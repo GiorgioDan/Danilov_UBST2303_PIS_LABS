@@ -1,0 +1,30 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ post.title }}</title>
+    <link rel="stylesheet" href="{% static 'css/article.css' %}">
+</head>
+<body class="article">
+
+    <div class="header">
+        <div class="logo">Django public blog</div>
+        <a href="{% url 'archive' %}" class="all-articles-link">Все статьи</a>
+    </div>
+
+    <div class="article-content">
+        <h1 class="article-title">{{ post.title }}</h1>
+
+        <div class="article-meta">
+            <span class="article-author">{{ post.author.username }}</span>
+            <span class="article-created-date">{{ post.created_date|date:"d F Y" }}</span>
+        </div>
+
+        <div class="article-text">
+            {{ post.get_excerpt }}
+        </div>
+    </div>
+
+</body>
+</html>

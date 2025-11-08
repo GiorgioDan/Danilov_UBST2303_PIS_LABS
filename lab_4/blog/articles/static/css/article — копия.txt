@@ -1,0 +1,142 @@
+body {
+    background-color: #27ae60;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #2ecc71;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    background: rgba(0,0,0,0.2);
+    padding: 8px 16px;
+    border-radius: 6px;
+    letter-spacing: 1px;
+    color: white;
+}
+
+.all-articles-link {
+    color: white;
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.all-articles-link:hover {
+    color: #f1c40f;
+    text-decoration: none;
+}
+
+.article .article-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.article .article-title {
+    font-size: 36px;
+    font-weight: bold;
+    margin: 20px 0 10px;
+    line-height: 1.2;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.article .article-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #ecf0f1;
+}
+
+.article .article-author {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.article .article-created-date {
+    font-style: italic;
+}
+
+.article .article-text {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.archive .archive-list {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.archive .one-post {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 0;
+    background: transparent;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.archive .one-post:last-child {
+    border-bottom: none;
+}
+
+.archive .post-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    border-bottom: 2px solid rgba(255,255,255,0.2);
+    padding-bottom: 5px;
+}
+
+.archive .post-title a {
+    color: white;
+    text-decoration: none;
+}
+
+.archive .post-title a:hover {
+    text-decoration: underline;
+    color: #f1c40f;
+}
+
+.archive .article-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #ecf0f1;
+}
+
+.archive .article-author {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.archive .article-created-date {
+    font-style: italic;
+}
+
+.archive .article-text {
+    font-size: 16px;
+    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
